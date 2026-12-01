@@ -19,7 +19,7 @@ public class Student
 
     public String grade()
     {
-      if (marks >= 80)
+      if (marks >= 90)
       {
         return "A";
       }
